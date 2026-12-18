@@ -4,9 +4,18 @@ Juego incremental en 3D: sopla velas en una capilla en penumbra, gana puntos y a
 
 Esta es una **versión de prueba para amigos**. Puede tener fallos y el equilibrio aún está cambiando.
 
-## ⬇️ Descargar
+## 🌐 Jugar en el navegador (recomendado)
+
+**[▶ Jugar ahora](https://davidramon15.github.io/apagar-velas-descarga/)**: sin descargar ni instalar nada. Funciona en Chrome, Edge o Firefox de ordenador.
+
+- La primera carga tarda un poco (unos 84 MB); las siguientes son rápidas.
+- La partida se guarda en tu navegador. Si borras los datos del navegador, se pierde.
+
+## ⬇️ Descargar para Windows
 
 **[Descargar la última versión](../../releases/latest)** → en la página que se abre, pulsa `ApagarVelas_prueba.zip`.
+
+Si Windows no deja abrirlo (*Control inteligente de aplicaciones*), usa la versión del navegador.
 
 ## ▶️ Cómo jugar
 
