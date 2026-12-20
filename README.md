@@ -6,9 +6,10 @@ Esta es una **versión de prueba para amigos**. Puede tener fallos y el equilibr
 
 ## 🌐 Jugar en el navegador (recomendado)
 
-**[▶ Jugar ahora](https://davidramon15.github.io/apagar-velas-descarga/)**: sin descargar ni instalar nada. Funciona en Chrome, Edge o Firefox de ordenador.
+**[▶ Jugar la demo](https://davidramon15.github.io/apagar-velas-descarga/)**: sin descargar ni instalar nada. Funciona en Chrome, Edge o Firefox de ordenador.
 
-- La primera carga tarda un poco (unos 84 MB); las siguientes son rápidas.
+- Es la **demo**: la Capilla Mayor, la de las Ánimas, consagrar, reliquias, los dos primeros guardianes y todos los eventos. El resto queda para el juego completo.
+- La primera carga tarda un poco (unos 86 MB); las siguientes son rápidas.
 - La partida se guarda en tu navegador. Si borras los datos del navegador, se pierde.
 
 ## ⬇️ Descargar para Windows
