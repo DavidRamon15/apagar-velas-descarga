@@ -14,14 +14,14 @@ Esta es una **versión de prueba para amigos**. Puede tener fallos y el equilibr
 
 ## ⬇️ Descargar para Windows
 
-**[Descargar la última versión](../../releases/latest)** → en la página que se abre, pulsa `ApagarVelas_demo.zip`. Es la misma demo que la del navegador.
+**[Descargar la última versión](../../releases/latest)** → en la página que se abre, pulsa `TheDevilsCandles_demo.zip`. Es la misma demo que la del navegador.
 
 Si Windows no deja abrirlo (*Control inteligente de aplicaciones*), usa la versión del navegador.
 
 ## ▶️ Cómo jugar
 
 1. Descomprime el zip (clic derecho → *Extraer todo*).
-2. Entra en la carpeta **Apagar Velas Demo** y abre `ApagarVelasDemo.exe`.
+2. Entra en la carpeta **The Devil's Candles Demo** y abre `TheDevilsCandlesDemo.exe`.
    - Deja los archivos `.dll` en la misma carpeta que el `.exe`; sin ellos no arranca.
 3. Si Windows muestra *«Windows protegió su PC»*, pulsa **Más información → Ejecutar de todas formas**. Sale porque el juego aún no está firmado.
 
